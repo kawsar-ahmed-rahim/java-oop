@@ -1,4 +1,4 @@
-public class ARITHMATIC {
+public class Arithmatic {
     public static void main(String[] args) {
 
         int a = 10;
@@ -10,8 +10,12 @@ public class ARITHMATIC {
         }
         catch (ArithmeticException e) {
             System.out.println("Arithmetic Exception caught!");
+            e.getMessage();
+            e.printStack();
         }
 
-        System.out.println("Program continues...");
+       finally{
+         System.out.println("Program continues...");
+       }
     }
 }

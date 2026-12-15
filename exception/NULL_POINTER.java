@@ -10,6 +10,8 @@ public class NULL_POINTER {
             System.out.println("Null Pointer Exception caught!");
         }
 
-        System.out.println("Program continues...");
+       finally{
+         System.out.println("Program continues...");
+       }
     }
 }

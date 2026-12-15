@@ -10,6 +10,8 @@ public class OUTBOUND {
             System.out.println("Array index out of bounds exception caught!");
         }
 
-        System.out.println("Program continues...");
+       finally{
+         System.out.println("Program continues...");
+       }
     }
 }
